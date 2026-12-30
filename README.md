@@ -157,13 +157,3 @@ mv reports/index.html docs/index.html
 # 5. Run automated data quality & zero-PII-leak tests
 Rscript tests/test_pipeline.R
 ```
-
----
-
-## Deploy to GitHub Pages (3 Steps)
-
-1. Push this repository to GitHub (`leonliu00718-cmyk/nz-charities-governance-pipeline`).
-2. In your GitHub repository, go to **Settings → Pages → Build and deployment**.
-3. Set **Source** to **Deploy from a branch**, choose **Branch: `main`** and folder **`/docs`**, and click **Save**. Your self-contained interactive report will be live within ~60 seconds at `https://leonliu00718-cmyk.github.io/nz-charities-governance-pipeline/`.
-
-*(Optional: Add a repository secret named `HASH_SALT` under **Settings → Secrets and variables → Actions** to enable one-click refreshes via `.github/workflows/render-report.yml`.)*
