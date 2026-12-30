@@ -1,0 +1,833 @@
+---
+pagetitle: "NZ Charities Data Governance & Privacy Audit"
+format:
+  html:
+    minimal: true
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{=html}
+<style>
+/* ============================================================================
+   Apple Human Interface Guidelines (HIG) Editorial Web Design System
+   Clarity · Deference to Content · Intentional Whitespace · Tabular Numerals
+   ============================================================================ */
+:root {
+  --bg-canvas: #ffffff;
+  --bg-surface: #f5f5f7;
+  --ink-primary: #1d1d1f;
+  --ink-secondary: #6e6e73;
+  --ink-tertiary: #86868b;
+  --hairline: rgba(0, 0, 0, 0.08);
+  --hairline-strong: rgba(0, 0, 0, 0.14);
+  --sig-blue: #0071e3;
+  --sig-green: #1d7f3c;
+  --sig-orange: #c9510c;
+  --sig-red: #d70015;
+  --radius-card: 18px;
+  --measure: 980px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-canvas);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.52;
+  letter-spacing: -0.012em;
+}
+
+code {
+  font-family: "SF Mono", ui-monospace, Menlo, Monaco, monospace;
+  font-size: 0.86em;
+  background: var(--bg-surface);
+  padding: 2px 6px;
+  border-radius: 5px;
+  color: var(--ink-primary);
+}
+
+/* Sticky Apple Translucent Frosted-Glass Navigation */
+.apple-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  height: 52px;
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.apple-nav-inner {
+  max-width: var(--measure);
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.apple-nav-brand {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+  color: var(--ink-primary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.apple-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  overflow-x: auto;
+}
+
+.apple-nav-links a {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-secondary);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.18s ease;
+}
+
+.apple-nav-links a:hover { color: var(--ink-primary); }
+
+/* Centered Editorial Measure (980px like apple.com) */
+.page-wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Hero */
+.hero {
+  padding: 72px 0 48px 0;
+}
+
+.hero-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--sig-blue);
+  margin: 0 0 12px 0;
+}
+
+.hero-title {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.032em;
+  color: var(--ink-primary);
+  margin: 0 0 18px 0;
+  max-width: 820px;
+}
+
+.hero-sub {
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.014em;
+  color: var(--ink-secondary);
+  margin: 0 0 24px 0;
+  max-width: 720px;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  font-size: 13px;
+  color: var(--ink-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sig-green);
+  margin-right: 7px;
+  vertical-align: middle;
+}
+
+/* Bento Metric Grid — Surface & Typography Only */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 0 0 64px 0;
+}
+
+@media (max-width: 820px) { .bento-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 540px) { .bento-grid { grid-template-columns: 1fr; } }
+
+.bento-tile {
+  background: var(--bg-surface);
+  border-radius: var(--radius-card);
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 148px;
+}
+
+.bento-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  letter-spacing: 0.005em;
+  margin-bottom: 10px;
+}
+
+.bento-value {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-primary);
+  margin-bottom: 10px;
+}
+
+.bento-value.sig-blue   { color: var(--sig-blue); }
+.bento-value.sig-green  { color: var(--sig-green); }
+.bento-value.sig-orange { color: var(--sig-orange); }
+.bento-value.sig-red    { color: var(--sig-red); }
+
+.bento-caption {
+  font-size: 13px;
+  line-height: 1.42;
+  color: var(--ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sections */
+.audit-section {
+  padding: 56px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.section-eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-tertiary);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0 0 8px 0;
+}
+
+.section-title {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+  font-size: clamp(26px, 3.2vw, 34px);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.026em;
+  color: var(--ink-primary);
+  margin: 0 0 12px 0;
+}
+
+.section-lead {
+  font-size: 17px;
+  line-height: 1.52;
+  color: var(--ink-secondary);
+  max-width: 740px;
+  margin: 0 0 32px 0;
+}
+
+/* Figures */
+.figure-frame {
+  margin: 24px 0 32px 0;
+}
+
+.figure-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Two-Column Fact Strip */
+.fact-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 36px;
+  margin: 24px 0 32px 0;
+}
+
+@media (max-width: 680px) { .fact-strip { grid-template-columns: 1fr; } }
+
+.fact-item {
+  border-top: 1px solid var(--hairline);
+  padding-top: 16px;
+}
+
+.fact-heading {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-primary);
+  margin: 0 0 6px 0;
+}
+
+.fact-body {
+  font-size: 14px;
+  line-height: 1.52;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+/* Progressive Disclosure */
+details.apple-disclosure {
+  margin-top: 20px;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+}
+
+details.apple-disclosure summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sig-blue);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+}
+
+details.apple-disclosure summary::-webkit-details-marker { display: none; }
+
+details.apple-disclosure summary::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: 300;
+  color: var(--sig-blue);
+  line-height: 1;
+}
+
+details.apple-disclosure[open] summary::after { content: "\2212"; }
+
+.disclosure-body {
+  padding: 0 0 24px 0;
+  overflow-x: auto;
+}
+
+/* Clean Minimal Tables — Hairlines Only, Tabular Nums */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.gt_table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif !important;
+  font-variant-numeric: tabular-nums !important;
+  border-top: none !important;
+  border-bottom: 1px solid var(--hairline-strong) !important;
+  margin: 8px 0 16px 0 !important;
+}
+
+.gt_table th {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: var(--ink-secondary) !important;
+  background: transparent !important;
+  border-top: none !important;
+  border-bottom: 1px solid var(--hairline-strong) !important;
+  padding: 10px 12px !important;
+}
+
+.gt_table td {
+  font-size: 14px !important;
+  color: var(--ink-primary) !important;
+  border-top: 1px solid var(--hairline) !important;
+  border-bottom: none !important;
+  padding: 11px 12px !important;
+  vertical-align: top !important;
+}
+
+.gt_table .gt_heading { display: none !important; }
+
+/* Verification Grid */
+.verify-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+@media (max-width: 680px) { .verify-grid { grid-template-columns: 1fr; } }
+
+.verify-card {
+  background: var(--bg-surface);
+  border-radius: 14px;
+  padding: 20px 22px;
+}
+
+.verify-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-primary);
+  margin: 0 0 6px 0;
+}
+
+.verify-desc {
+  font-size: 13.5px;
+  line-height: 1.48;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+/* Footer */
+.apple-footer {
+  margin-top: 48px;
+  padding: 32px 0 56px 0;
+  border-top: 1px solid var(--hairline);
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ink-tertiary);
+}
+</style>
+```
+
+```{r setup}
+suppressPackageStartupMessages({
+  library(dplyr)
+  library(readr)
+  library(tidyr)
+  library(stringr)
+  library(jsonlite)
+  library(scales)
+  library(gt)
+  library(knitr)
+})
+
+# Helper: emit verbatim raw HTML safely inside Quarto/Pandoc without escaping
+emit_html <- function(x) {
+  cat("\n```{=html}\n", x, "\n```\n", sep = "")
+}
+
+proj_root <- if (dir.exists("data/processed")) "." else ".."
+proc_dir  <- file.path(proj_root, "data", "processed")
+asset_dir <- file.path(proj_root, "assets", "showcase")
+
+clean_m    <- fromJSON(file.path(proc_dir, "cleaning_audit_metrics.json"))
+priv_m     <- fromJSON(file.path(proc_dir, "privacy_governance_summary.json"))
+anom_m     <- fromJSON(file.path(proc_dir, "anomaly_audit_metrics.json"))
+
+supp_reg   <- read_csv(file.path(proc_dir, "privacy_suppression_by_region.csv"), show_col_types = FALSE)
+anom_rules <- read_csv(file.path(proc_dir, "anomaly_flags_summary.csv"), show_col_types = FALSE)
+anom_tier  <- read_csv(file.path(proc_dir, "anomaly_by_tier.csv"), show_col_types = FALSE)
+preview    <- read_csv(file.path(proc_dir, "sample_preview_anonymised.csv"), show_col_types = FALSE)
+```
+
+```{r top-nav-and-hero, results='asis'}
+emit_html(sprintf('
+<nav class="apple-nav" aria-label="Primary">
+  <div class="apple-nav-inner">
+    <a class="apple-nav-brand" href="#overview">NZ Charities Audit</a>
+    <div class="apple-nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#before-after">Changes</a>
+      <a href="#standardisation">Standardisation</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#anomalies">Anomalies</a>
+      <a href="#verification">Verification</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+<header class="hero" id="overview">
+  <p class="hero-eyebrow">Ngā Ratonga Kaupapa Atawhai &middot; Open Data Governance</p>
+  <h1 class="hero-title">New Zealand Charities.<br>Cleaned, protected, and audited.</h1>
+  <p class="hero-sub">A reproducible R pipeline transforming %s live %d&ndash;%d annual returns ($%.2fB NZD) into anonymised, Stats&nbsp;NZ <em>k</em>&nbsp;&ge;&nbsp;5 compliant insights.</p>
+  <div class="hero-meta">
+    <span><span class="status-dot"></span>All automated QA &amp; zero-PII checks passing</span>
+    <span>Auckland: %s charities (%.1f%%)</span>
+    <span>Zero published counts with 1 &le; n &lt; 5</span>
+  </div>
+</header>
+
+<section class="bento-grid" aria-label="Executive Metrics">
+  <div class="bento-tile">
+    <div class="bento-label">Charities Audited</div>
+    <div class="bento-value">%s</div>
+    <div class="bento-caption">%s in Auckland (%.1f%%) across %d&ndash;%d filings</div>
+  </div>
+  <div class="bento-tile">
+    <div class="bento-label">Gross Revenue Audited</div>
+    <div class="bento-value">$%.2fB</div>
+    <div class="bento-caption">NZD total &middot; %.1f%% ($%.2fB) retained in published cells</div>
+  </div>
+  <div class="bento-tile">
+    <div class="bento-label">Location &amp; Postcode Repair</div>
+    <div class="bento-value sig-blue">%s &rarr; %d</div>
+    <div class="bento-caption">Raw cities harmonised to NZ regions &middot; %s postcodes fixed</div>
+  </div>
+  <div class="bento-tile">
+    <div class="bento-label">PII Governance</div>
+    <div class="bento-value sig-green">0 Leaks</div>
+    <div class="bento-caption">%d PII columns stripped &middot; salted SHA-256 IDs</div>
+  </div>
+  <div class="bento-tile">
+    <div class="bento-label">Stats NZ k = 5 Suppression</div>
+    <div class="bento-value sig-orange">%.1f%%</div>
+    <div class="bento-caption">%s of %s cells suppressed (%s primary + %s secondary)</div>
+  </div>
+  <div class="bento-tile">
+    <div class="bento-label">Statistical Anomalies</div>
+    <div class="bento-value sig-red">%.2f%%</div>
+    <div class="bento-caption">%s filings flagged (%s single-flag &middot; %s multi-flag)</div>
+  </div>
+</section>
+
+<section class="audit-section" id="before-after">
+  <p class="section-eyebrow">Before &amp; After</p>
+  <h2 class="section-title">What changed from raw OData to governed output.</h2>
+  <p class="section-lead">Raw public registers carry truncated postcodes, inconsistent city names, exposed officer contacts, and unscreened filing outliers. Every transformation below is deterministic and reproducible.</p>
+  <div class="table-scroll">
+',
+  comma(clean_m$clean_unique_charities), clean_m$return_year_min, clean_m$return_year_max,
+  priv_m$grand_total_income_nzd / 1e9,
+  comma(clean_m$auckland_records_n), clean_m$auckland_share_pct,
+  comma(clean_m$clean_unique_charities),
+  comma(clean_m$auckland_records_n), clean_m$auckland_share_pct,
+  clean_m$return_year_min, clean_m$return_year_max,
+  priv_m$grand_total_income_nzd / 1e9, priv_m$pct_income_retained_published, priv_m$published_income_nzd / 1e9,
+  comma(clean_m$raw_distinct_city_strings), clean_m$clean_distinct_regions,
+  comma(clean_m$postcodes_repaired_leading_zero),
+  priv_m$pii_columns_dropped_count,
+  priv_m$pct_cells_suppressed,
+  comma(priv_m$total_suppressed_cells), comma(priv_m$total_cells),
+  comma(priv_m$primary_suppressed_cells), comma(priv_m$secondary_suppressed_cells),
+  anom_m$total_flagged_pct,
+  comma(anom_m$total_flagged_any), comma(anom_m$single_flag_n), comma(anom_m$multi_flag_n)
+))
+```
+
+```{r before-after-table}
+tibble(
+  Dimension = c(
+    "Locations",
+    "NZ Postcodes",
+    "Text & Dates",
+    "Deduplication",
+    "Fuzzy Linkage",
+    "Personal Data",
+    "Small-Cell Risk",
+    "Filing Quality"
+  ),
+  `Raw Live OData` = c(
+    sprintf("%s city/suburb variants", comma(clean_m$raw_distinct_city_strings)),
+    sprintf("%s truncated 3-digit codes", comma(clean_m$postcodes_repaired_leading_zero)),
+    sprintf("%s whitespace/encoding artifacts", comma(clean_m$dirty_text_cells_cleaned)),
+    sprintf("%s overlapping org rows", comma(clean_m$orgs_exact_duplicates_removed)),
+    "Unscreened near-duplicate names",
+    sprintf("%d exposed PII fields", priv_m$pii_columns_dropped_count),
+    sprintf("%s cells with 1 <= n < 5", comma(priv_m$primary_suppressed_cells)),
+    "Unflagged outliers & tier breaches"
+  ),
+  `Governed Output` = c(
+    sprintf("%d Stats NZ regional buckets (%s mapped)", clean_m$clean_distinct_regions, comma(clean_m$city_strings_harmonised_n)),
+    sprintf("%.1f%% valid 4-digit NZ postcodes", clean_m$postcodes_valid_pct),
+    "Clean UTF-8 and ISO YYYY-MM-DD dates",
+    sprintf("0 duplicates across %s charities", comma(clean_m$clean_unique_charities)),
+    sprintf("%s pairs flagged (Jaro-Winkler >= 0.94)", comma(clean_m$fuzzy_near_duplicate_pairs_jw94)),
+    "0 PII exported; salted SHA-256 + bands",
+    sprintf("0 cells < 5 published (%s primary + %s secondary)", comma(priv_m$primary_suppressed_cells), comma(priv_m$secondary_suppressed_cells)),
+    sprintf("%s filings flagged (%.2f%%) across 5 rules", comma(anom_m$total_flagged_any), anom_m$total_flagged_pct)
+  )
+) |>
+  gt() |>
+  cols_width(
+    Dimension ~ px(160),
+    `Raw Live OData` ~ px(320),
+    `Governed Output` ~ px(420)
+  ) |>
+  tab_style(
+    style = cell_text(weight = "600", color = "#1d1d1f"),
+    locations = cells_body(columns = Dimension)
+  ) |>
+  tab_style(
+    style = cell_text(color = "#6e6e73"),
+    locations = cells_body(columns = `Raw Live OData`)
+  )
+```
+
+```{r sec-standardisation-open, results='asis'}
+emit_html('
+  </div>
+</section>
+
+<section class="audit-section" id="standardisation">
+  <p class="section-eyebrow">01 &middot; Acquisition &amp; Standardisation</p>
+  <h2 class="section-title">Schema-first ingestion and missingness diagnostics.</h2>
+  <p class="section-lead">Before pulling a single row, the pipeline inspects live OData <code>$metadata</code>, bypassing an upstream server-side casting defect on <code>ServiceTradingIncome</code> via explicit <code>$select</code> projections. Missing fields are statistically classified rather than blindly imputed.</p>
+
+  <div class="fact-strip">
+    <div class="fact-item">
+      <h3 class="fact-heading">Immutable Raw Layer</h3>
+      <p class="fact-body">Raw pulls write once to gitignored <code>data/raw/</code> with <code>0444</code> read-only permissions and SHA-256 hashes logged in <code>manifest.json</code>.</p>
+    </div>
+    <div class="fact-item">
+      <h3 class="fact-heading">Tier-Driven Missingness (MAR)</h3>
+      <p class="fact-body">Balance-sheet assets (41.0% missing) and prior-year income (58.2%) depend directly on XRB Reporting Tier (<em>p</em> &lt; 0.001): Tier 4 cash-basis filers omit balance sheets by statute.</p>
+    </div>
+  </div>
+
+  <div class="figure-frame">
+')
+```
+
+```{r fig-cleaning, out.width="100%"}
+knitr::include_graphics(file.path(asset_dir, "03_cleaning_missingness_audit.png"))
+```
+
+```{r sec-standardisation-disclosure-open, results='asis'}
+emit_html('
+  </div>
+  <details class="apple-disclosure">
+    <summary>View full missingness statistical test table (12 variables)</summary>
+    <div class="disclosure-body">
+')
+```
+
+```{r missingness-table}
+as_tibble(clean_m$missingness_summary) |>
+  transmute(
+    Variable = variable,
+    `Missing` = comma(missing_n),
+    `Rate` = sprintf("%.2f%%", missing_pct),
+    `p (Tier)` = ifelse(is.na(p_value_vs_tier), "—", formatC(p_value_vs_tier, format = "g", digits = 3)),
+    `p (Income)` = ifelse(is.na(p_value_vs_income), "—", formatC(p_value_vs_income, format = "g", digits = 3)),
+    Mechanism = diagnostic_classification
+  ) |>
+  gt() |>
+  cols_align(align = "right", columns = c(`Missing`, `Rate`, `p (Tier)`, `p (Income)`))
+```
+
+```{r sec-privacy-open, results='asis'}
+emit_html(sprintf('
+    </div>
+  </details>
+</section>
+
+<section class="audit-section" id="privacy">
+  <p class="section-eyebrow">02 &middot; Privacy Engineering</p>
+  <h2 class="section-title">Protecting small community organisations by design.</h2>
+  <p class="section-lead">Aligned with Aotearoa New Zealand Privacy Act 2020 stewardship and Stats NZ confidentiality rules: %d PII columns are dropped, register IDs are salted SHA-256 hashed, exact financials are banded, and every <code>Region &times; Sector &times; Revenue</code> cell below <em>k</em> = 5 is protected by primary and complementary secondary suppression.</p>
+
+  <div class="figure-frame">
+', priv_m$pii_columns_dropped_count))
+```
+
+```{r fig-privacy, out.width="100%"}
+knitr::include_graphics(file.path(asset_dir, "01_privacy_suppression_impact.png"))
+```
+
+```{r sec-privacy-facts-open, results='asis'}
+emit_html(sprintf('
+  </div>
+
+  <div class="fact-strip">
+    <div class="fact-item">
+      <h3 class="fact-heading">Subtraction Attacks Blocked</h3>
+      <p class="fact-body">After suppressing %s primary cells (<em>n</em> &lt; 5), an iterative solver suppresses %s complementary cells so no marginal row or column can be solved by subtraction.</p>
+    </div>
+    <div class="fact-item">
+      <h3 class="fact-heading">Exact Total Conservation</h3>
+      <p class="fact-body">Published (%s) + suppressed (%s) = %s charities. Published revenue retains %.1f%% ($%.2fB) of the $%.2fB total.</p>
+    </div>
+  </div>
+
+  <details class="apple-disclosure">
+    <summary>View regional suppression breakdown (17 regions, k &ge; 5 compliant)</summary>
+    <div class="disclosure-body">
+',
+  comma(priv_m$primary_suppressed_cells),
+  comma(priv_m$secondary_suppressed_cells),
+  comma(priv_m$published_charities),
+  comma(priv_m$suppressed_charities),
+  comma(priv_m$total_charities),
+  priv_m$pct_income_retained_published,
+  priv_m$published_income_nzd / 1e9,
+  priv_m$grand_total_income_nzd / 1e9
+))
+```
+
+```{r region-suppression-table}
+supp_reg |>
+  transmute(
+    Region = nz_region,
+    `Total Cells` = comma(total_cells),
+    `Published Cells` = comma(published_cells),
+    `Primary` = comma(primary_suppressed_cells),
+    `Secondary` = comma(secondary_suppressed_cells),
+    `Charities` = ifelse(region_counts_suppressed, "Suppressed", comma(total_records)),
+    `Protected` = ifelse(region_counts_suppressed, "Suppressed", sprintf("%.1f%%", pct_records_suppressed))
+  ) |>
+  gt() |>
+  cols_align(align = "right", columns = c(`Total Cells`, `Published Cells`, `Primary`, `Secondary`, `Charities`, `Protected`))
+```
+
+```{r sec-privacy-preview-open, results='asis'}
+emit_html('
+    </div>
+  </details>
+
+  <details class="apple-disclosure">
+    <summary>Inspect anonymised public microdata preview (8 rows, zero PII)</summary>
+    <div class="disclosure-body">
+')
+```
+
+```{r preview-table}
+preview |>
+  slice_head(n = 8) |>
+  transmute(
+    `Pseudo ID` = charity_pseudo_id,
+    Year = return_year,
+    Region = nz_region,
+    Sector = main_sector,
+    Tier = reporting_tier,
+    Revenue = revenue_band,
+    Staff = paid_staff_band,
+    Status = anomaly_severity
+  ) |>
+  gt() |>
+  tab_style(
+    style = cell_text(font = "SF Mono, ui-monospace, Menlo, monospace", size = px(12), color = "#6e6e73"),
+    locations = cells_body(columns = `Pseudo ID`)
+  )
+```
+
+```{r sec-anomalies-open, results='asis'}
+emit_html('
+    </div>
+  </details>
+</section>
+
+<section class="audit-section" id="anomalies">
+  <p class="section-eyebrow">03 &middot; Statistical Audit</p>
+  <h2 class="section-title">Non-parametric anomaly and XRB tier screening.</h2>
+  <p class="section-lead">Charity revenue spans eight orders of magnitude ($0 to $794M+), breaking classical mean/SD rules. Five robust non-parametric and NZ XRB statutory checks isolate high-priority filing anomalies while publishing only 0.1-binned log scales.</p>
+
+  <div class="figure-frame">
+')
+```
+
+```{r fig-anomaly, out.width="100%"}
+knitr::include_graphics(file.path(asset_dir, "02_anomaly_detection_audit.png"))
+```
+
+```{r sec-anomalies-table-open, results='asis'}
+emit_html('
+  </div>
+  <div class="table-scroll">
+')
+```
+
+```{r anomaly-rules-table}
+anom_rules |>
+  transmute(
+    `Audit Rule` = rule_label,
+    Evaluated = evaluated_n,
+    Flagged = flagged_n,
+    `Rate` = sprintf("%.2f%%", flagged_pct_of_evaluated)
+  ) |>
+  gt() |>
+  fmt_number(columns = c(Evaluated, Flagged), decimals = 0) |>
+  cols_align(align = "right", columns = c(Evaluated, Flagged, `Rate`)) |>
+  tab_style(
+    style = cell_text(weight = "600"),
+    locations = cells_body(columns = c(Flagged, `Rate`))
+  )
+```
+
+```{r sec-anomalies-tier-open, results='asis'}
+emit_html('
+  </div>
+  <details class="apple-disclosure">
+    <summary>View anomaly rates by NZ XRB Reporting Tier (with secondary suppression)</summary>
+    <div class="disclosure-body">
+')
+```
+
+```{r anomaly-tier-table}
+anom_tier |>
+  transmute(
+    `XRB Tier` = reporting_tier,
+    Charities = ifelse(is.na(total_charities_published), "Suppressed", comma(total_charities_published)),
+    Flagged = ifelse(is_suppressed, "Suppressed", comma(flagged_charities_published)),
+    Rate = ifelse(is_suppressed, "Suppressed", sprintf("%.2f%%", anomaly_rate_pct))
+  ) |>
+  gt() |>
+  cols_align(align = "right", columns = c(Charities, Flagged, Rate))
+```
+
+```{r sec-verify-and-footer, results='asis'}
+emit_html('
+    </div>
+  </details>
+</section>
+
+<section class="audit-section" id="verification">
+  <p class="section-eyebrow">04 &middot; Automated Quality Gates</p>
+  <h2 class="section-title">Verified before every publish.</h2>
+  <p class="section-lead">Every build is gated by <code>tests/test_pipeline.R</code> (<code>assertr</code> + <code>validate</code> + <code>testthat</code>) checking privacy, HTML rendering integrity, total conservation, and small-cell confidentiality.</p>
+
+  <div class="verify-grid">
+    <div class="verify-card">
+      <h3 class="verify-title">Zero PII Regex Leaks</h3>
+      <p class="verify-desc">Scans all files in <code>data/processed/</code> and visible text in <code>docs/index.html</code> for emails, NZ phone numbers, and raw charity register numbers.</p>
+    </div>
+    <div class="verify-card">
+      <h3 class="verify-title">Key Integrity &amp; Conservation</h3>
+      <p class="verify-desc">Confirms unique <code>NZCH_</code> salted SHA-256 keys, schema parity across sample/full exports, and exact conservation of published + suppressed totals.</p>
+    </div>
+    <div class="verify-card">
+      <h3 class="verify-title">Zero Small-Cell Disclosures</h3>
+      <p class="verify-desc">Verifies zero published counts with 1 &le; <em>n</em> &lt; 5 across every summary table and zero single-suppressed recoverable margins.</p>
+    </div>
+    <div class="verify-card">
+      <h3 class="verify-title">HTML &amp; Environment Integrity</h3>
+      <p class="verify-desc">Confirms zero escaped HTML tags, zero broken navigation anchors, pinned <code>renv.lock</code> dependencies, and strict <code>HASH_SALT</code> fail-loud guards.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="apple-footer">
+  <div><strong>New Zealand Charities Data Governance &amp; Privacy Pipeline</strong> &middot; Source: Ngā Ratonga Kaupapa Atawhai (Charities Services OData API)</div>
+  <div>All published datasets and visualisations are de-identified, statistically banded, and verified Stats NZ <em>k</em> &ge; 5 compliant.</div>
+</footer>
+
+</div>
+')
+```

@@ -1,0 +1,51 @@
+charity_pseudo_id,return_year,registration_status,legal_structure,reporting_tier,nz_region,main_sector,revenue_band,donations_band,assets_band,paid_staff_band,volunteer_band,cell_suppressed_flag,anomaly_flag_count,anomaly_severity,primary_anomaly_type
+NZCH_c2279939bf524ddab6627181,2025,Registered,Charitable Trust,Tier3,Bay of Plenty,Arts / culture / heritage,"$250,000-$999,999",$0 / Nil,"$50,000-$249,999",5-19,1-4,FALSE,0,Clean (No Flags),None
+NZCH_de78133cef6b2cd5950bfe48,2026,Registered,Incorporated Society,Tier4,Wellington,Education / training / research,"$1-$9,999",$0 / Nil,Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_c04d2a974606baa19f9a3002,2026,Registered,Unincorporated / Community Entity,Tier3,Manawatū-Whanganui,Religious activities,"$50,000-$249,999","$50,000-$249,999","$250,000-$999,999",1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_4c80a58a7429132b65932b97,2026,Registered,Charitable Trust,Tier3,Canterbury,Education / training / research,"$250,000-$999,999","$1-$9,999",$5M+,0,0,FALSE,0,Clean (No Flags),None
+NZCH_ca7898fbf7067eab3a6a0b9f,2026,Registered,Unincorporated / Community Entity,Tier4,Canterbury,Community development,"$10,000-$49,999","$1-$9,999",Unknown,1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_797037e0394d1471a1d5ebdc,2026,Registered,Charitable Trust,Tier3,Bay of Plenty,Social services,$1M-$4.99M,"$10,000-$49,999",$5M+,20-99,0,FALSE,0,Clean (No Flags),None
+NZCH_48ef7defa1381d1c5d213151,2026,Registered,Unincorporated / Community Entity,Tier3,Auckland,Arts / culture / heritage,"$250,000-$999,999","$50,000-$249,999","$50,000-$249,999",0,1-4,FALSE,0,Clean (No Flags),None
+NZCH_f891c1af8829f6eb351b70fb,2026,Registered,Other / Unspecified,Tier3,Auckland,Religious activities,"$250,000-$999,999","$250,000+",$1M-$4.99M,5-19,1-4,FALSE,0,Clean (No Flags),None
+NZCH_2d1d975bb1a376944c9d51fd,2026,Registered,Other / Unspecified,Tier3,Wellington,Environment / conservation,"$50,000-$249,999",$0 / Nil,$1M-$4.99M,0,0,FALSE,0,Clean (No Flags),None
+NZCH_7718f5cf6235de8799aafd15,2026,Registered,Charitable Trust,Tier4,Southland,Religious activities,"$50,000-$249,999","$10,000-$49,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_f37ec777fdb5b81343108c6d,2026,Registered,Charitable Trust,Tier3,Canterbury,People with disabilities,"$250,000-$999,999","$50,000-$249,999",$5M+,1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_15d05a7709298611eb1c63ce,2026,Registered,Other / Unspecified,Tier3,Waikato,Emergency / disaster relief,"$50,000-$249,999","$50,000-$249,999","$50,000-$249,999",0,0,FALSE,0,Clean (No Flags),None
+NZCH_a3cf4292c2918e7405f8a5b4,2026,Registered,Māori / Statutory Entity,Tier3,Wellington,Health,"$250,000-$999,999","$1-$9,999",$1M-$4.99M,5-19,0,FALSE,0,Clean (No Flags),None
+NZCH_792e80341c4413475e3ebaf2,2026,Registered,Incorporated Society,Tier4,West Coast,Community development,"$10,000-$49,999",$0 / Nil,Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_50dab03c1f976cd45616acab,2026,Registered,Charitable Trust,Tier4,Canterbury,Arts / culture / heritage,"$50,000-$249,999","$1-$9,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_d030ea80ffc60c787534399f,2026,Registered,Charitable Trust,Tier4,Hawke's Bay,Community development,"$50,000-$249,999","$50,000-$249,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_ac13fcf238b0e1b281e67e4c,2026,Registered,Charitable Trust,Tier3,Auckland,Unspecified,"$1-$9,999",$0 / Nil,"$50,000-$249,999",0,0,FALSE,0,Clean (No Flags),None
+NZCH_440e0877e9b8c5a27a03757a,2026,Registered,Other / Unspecified,Tier1,Auckland,People with disabilities,$5M+,$0 / Nil,$5M+,100+,0,FALSE,0,Clean (No Flags),None
+NZCH_ac347a3ff34355a67bf7a2c9,2026,Registered,Unincorporated / Community Entity,Tier4,Waikato,Sport / recreation,"$50,000-$249,999",$0 / Nil,Unknown,0,1-4,FALSE,0,Clean (No Flags),None
+NZCH_054c7628b38a48b6d72a9170,2026,Registered,Unincorporated / Community Entity,Tier3,West Coast,Community development,"$10,000-$49,999","$10,000-$49,999","$50,000-$249,999",0,0,FALSE,0,Clean (No Flags),None
+NZCH_33c4faf8d3e9344fd8ff4fd5,2025,Registered,Charitable Trust,Tier3,Auckland,Unspecified,"$50,000-$249,999",$0 / Nil,"$10,000-$49,999",1-4,1-4,FALSE,0,Clean (No Flags),None
+NZCH_4567914c38bc4ab3847f6a2b,2026,Registered,Charitable Trust,Tier4,Bay of Plenty,Education / training / research,"$10,000-$49,999","$1-$9,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_1ba8409345b26f98da6311c9,2026,Registered,Charitable Trust,Tier3,Auckland,Social services,"$250,000-$999,999","$50,000-$249,999","$250,000-$999,999",20-99,0,FALSE,0,Clean (No Flags),None
+NZCH_88fccf58a0bcf6a4fda3e7b0,2026,Registered,Charitable Company,Tier2,Auckland,Accommodation / housing,$5M+,$0 / Nil,$1M-$4.99M,5-19,0,FALSE,0,Clean (No Flags),None
+NZCH_33ba7ee23747e32831f719dd,2026,Registered,Incorporated Society,Tier3,Wellington,Arts / culture / heritage,$1M-$4.99M,"$1-$9,999",$1M-$4.99M,20-99,0,FALSE,0,Clean (No Flags),None
+NZCH_b76799c3e70e8f4e99c9481f,2026,Registered,Unincorporated / Community Entity,Tier4,Wellington,Arts / culture / heritage,"$50,000-$249,999",$0 / Nil,Unknown,1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_34bfc24cc00fa1d6b7d915b4,2026,Registered,Charitable Trust,Tier3,Auckland,Religious activities,"$50,000-$249,999","$10,000-$49,999","$10,000-$49,999",0,0,FALSE,0,Clean (No Flags),None
+NZCH_8897d3ba4364b84710b5cf15,2026,Registered,Charitable Trust,Tier3,Auckland,Arts / culture / heritage,"$250,000-$999,999","$250,000+","$250,000-$999,999",0,0,FALSE,0,Clean (No Flags),None
+NZCH_77dee38d69779a538cbf3aa4,2026,Registered,Unincorporated / Community Entity,Tier4,Canterbury,Community development,"$50,000-$249,999","$10,000-$49,999",Unknown,5-19,0,FALSE,0,Clean (No Flags),None
+NZCH_9c8a3a07d3da4a4b1b53dbce,2026,Registered,Unincorporated / Community Entity,Tier4,Auckland,Social services,"$10,000-$49,999","$1-$9,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_36bbe5d992e7eec6777f0571,2026,Registered,Charitable Trust,Tier3,Waikato,Religious activities,"$250,000-$999,999","$250,000+","$50,000-$249,999",1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_b5723b0f77069a7693bfe170,2026,Registered,Incorporated Society,Tier3,Wellington,Religious activities,"$250,000-$999,999","$250,000+",$1M-$4.99M,1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_fa16dd4f2af1db5c120b07b8,2026,Registered,Unincorporated / Community Entity,Tier4,Otago,Religious activities,"$50,000-$249,999","$10,000-$49,999",Unknown,1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_e0d7b0e33376d5c647f31e7b,2026,Registered,Unincorporated / Community Entity,Tier4,Waikato,Fund-raising,"$10,000-$49,999","$10,000-$49,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_a09427875e35e6da78ced94f,2026,Registered,Unincorporated / Community Entity,Tier3,Canterbury,Emergency / disaster relief,"$50,000-$249,999","$10,000-$49,999",$1M-$4.99M,0,0,FALSE,0,Clean (No Flags),None
+NZCH_0acaa2478f2aa346959ffc64,2026,Registered,Charitable Trust,Tier4,Wellington,Education / training / research,$0 / Nil,$0 / Nil,Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_cbee1564139a5664df95a623,2026,Registered,Other / Unspecified,Tier4,Auckland,Religious activities,"$50,000-$249,999","$50,000-$249,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_7bd3b1b4bdd6e081f633aeb4,2026,Registered,Other / Unspecified,Tier3,Auckland,Unspecified,"$50,000-$249,999",$0 / Nil,$5M+,0,0,FALSE,0,Clean (No Flags),None
+NZCH_01dd4958e826a74a36aef331,2026,Registered,Unincorporated / Community Entity,Tier3,Canterbury,Social services,"$250,000-$999,999","$10,000-$49,999","$250,000-$999,999",5-19,0,FALSE,0,Clean (No Flags),None
+NZCH_7f7cf3e1d47628c897e31243,2026,Registered,Incorporated Society,Tier2,Wellington,Social services,$1M-$4.99M,"$250,000+",$1M-$4.99M,5-19,1-4,FALSE,0,Clean (No Flags),None
+NZCH_d6be08fe6cb223a91fac2d2b,2026,Registered,Charitable Trust,Tier3,Canterbury,Health,"$250,000-$999,999","$50,000-$249,999","$50,000-$249,999",1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_38bc3dd5b57f6be5c3ad44b5,2026,Registered,Incorporated Society,Tier4,Wellington,Education / training / research,"$10,000-$49,999","$1-$9,999",Unknown,0,0,FALSE,0,Clean (No Flags),None
+NZCH_c91a6c38c9002e73f559964a,2026,Registered,Charitable Trust,Tier2,Northland,Arts / culture / heritage,"$50,000-$249,999",$0 / Nil,"$10,000-$49,999",0,0,FALSE,1,Single Flag (Review),MAD Tier Revenue Outlier (|z|>3)
+NZCH_5e6ae811ec81720427d2ec49,2026,Registered,Incorporated Society,Tier4,Wellington,Sport / recreation,"$10,000-$49,999","$1-$9,999",Unknown,0,1-4,FALSE,0,Clean (No Flags),None
+NZCH_2c29389f0ca9869946df1060,2026,Registered,Charitable Trust,Tier3,Southland,Arts / culture / heritage,"$50,000-$249,999","$10,000-$49,999","$50,000-$249,999",0,0,FALSE,0,Clean (No Flags),None
+NZCH_d6759e4d9e7391b109308145,2026,Registered,Charitable Company,Tier3,Auckland,Education / training / research,"$50,000-$249,999",$0 / Nil,$5M+,0,0,FALSE,0,Clean (No Flags),None
+NZCH_2155f9c0d57b50d0feefeac1,2026,Registered,Unincorporated / Community Entity,Tier4,Manawatū-Whanganui,Arts / culture / heritage,"$10,000-$49,999","$1-$9,999",Unknown,1-4,0,FALSE,0,Clean (No Flags),None
+NZCH_adef0e73fbb1d8ac903b970e,2026,Registered,Unincorporated / Community Entity,Tier4,Southland,Religious activities,"$250,000-$999,999","$50,000-$249,999",Unknown,0,0,FALSE,1,Single Flag (Review),High Revenue / Zero Staff & Assets
+NZCH_fd4834b275503bb1bb3f9f7d,2026,Registered,Other / Unspecified,Tier3,Waikato,Social services,"$250,000-$999,999","$10,000-$49,999","$250,000-$999,999",5-19,0,FALSE,0,Clean (No Flags),None
+NZCH_d96ff960af17fb84c193b926,2026,Registered,Charitable Trust,Tier3,Auckland,Religious activities,"$10,000-$49,999",$0 / Nil,"$250,000-$999,999",0,0,FALSE,0,Clean (No Flags),None

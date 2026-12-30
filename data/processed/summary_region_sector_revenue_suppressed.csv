@@ -1,0 +1,1109 @@
+nz_region,main_sector,revenue_band,suppression_reason,is_suppressed,charity_count_published,charity_count_display,total_gross_income_published,total_donations_published,total_expenditure_published
+Auckland,Accommodation / housing,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Accommodation / housing,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Accommodation / housing,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Accommodation / housing,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,3448906,27547,3683335
+Auckland,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Accommodation / housing,$5M+,Published (k >= 5),FALSE,7,7,156004923,2278388,132870380
+Auckland,Arts / culture / heritage,$0 / Nil,Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,22,22,77628,21042,113590
+Auckland,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,21,21,586829,137825,572807
+Auckland,Arts / culture / heritage,$1M-$4.99M,Published (k >= 5),FALSE,7,7,17031804,2005963,11299705
+Auckland,Arts / culture / heritage,"$250,000-$999,999",Published (k >= 5),FALSE,20,20,11466925,2413877,12404808
+Auckland,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,22,22,2593868,374611,2483626
+Auckland,Arts / culture / heritage,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Care / protection of animals,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Care / protection of animals,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Care / protection of animals,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Care / protection of animals,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Community development,$0 / Nil,Published (k >= 5),FALSE,7,7,0,0,1
+Auckland,Community development,"$1-$9,999",Published (k >= 5),FALSE,21,21,86124,22597,128261
+Auckland,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,30,30,767194,235087,825892
+Auckland,Community development,$1M-$4.99M,Published (k >= 5),FALSE,13,13,27483795,5405594,28147198
+Auckland,Community development,"$250,000-$999,999",Published (k >= 5),FALSE,30,30,16259622,3246904,16316690
+Auckland,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,39,39,5202254,1230622,5039525
+Auckland,Community development,$5M+,Published (k >= 5),FALSE,6,6,162523648,6204112,113513744
+Auckland,Education / training / research,$0 / Nil,Published (k >= 5),FALSE,24,24,0,0,14945
+Auckland,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,46,46,142940,69661,679180
+Auckland,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,45,45,1049730,281540,1209751
+Auckland,Education / training / research,$1M-$4.99M,Published (k >= 5),FALSE,41,41,87171329,12716349,76707905
+Auckland,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,45,45,23547914,4523358,23111370
+Auckland,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,48,48,5851706,1850829,5969393
+Auckland,Education / training / research,$5M+,Published (k >= 5),FALSE,9,9,192029201,5173477,175594541
+Auckland,Emergency / disaster relief,"$10,000-$49,999",Published (k >= 5),FALSE,16,16,431717,111944,348604
+Auckland,Emergency / disaster relief,"$50,000-$249,999",Published (k >= 5),FALSE,11,11,1407061,458299,1240837
+Auckland,Environment / conservation,$0 / Nil,Published (k >= 5),FALSE,5,5,0,0,0
+Auckland,Environment / conservation,"$1-$9,999",Published (k >= 5),FALSE,10,10,20558,6017,16902
+Auckland,Environment / conservation,"$10,000-$49,999",Published (k >= 5),FALSE,6,6,112184,42881,94340
+Auckland,Environment / conservation,$1M-$4.99M,Published (k >= 5),FALSE,15,15,28663748,782208,28651037
+Auckland,Environment / conservation,"$250,000-$999,999",Published (k >= 5),FALSE,17,17,10556157,1588285,10237219
+Auckland,Environment / conservation,"$50,000-$249,999",Published (k >= 5),FALSE,18,18,2669044,639899,2413476
+Auckland,Fund-raising,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Fund-raising,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Fund-raising,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,237949,152101,236164
+Auckland,Fund-raising,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Fund-raising,"$50,000-$249,999",Published (k >= 5),FALSE,9,9,806952,256284,840532
+Auckland,Fund-raising,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Health,$0 / Nil,Published (k >= 5),FALSE,16,16,0,0,1004507
+Auckland,Health,"$1-$9,999",Published (k >= 5),FALSE,16,16,59612,25541,295636
+Auckland,Health,"$10,000-$49,999",Published (k >= 5),FALSE,15,15,377628,98121,417541
+Auckland,Health,$1M-$4.99M,Published (k >= 5),FALSE,27,27,57373001,5696517,49402590
+Auckland,Health,"$250,000-$999,999",Published (k >= 5),FALSE,25,25,14198346,2244558,12234104
+Auckland,Health,"$50,000-$249,999",Published (k >= 5),FALSE,17,17,2394571,500881,2503519
+Auckland,Health,$5M+,Published (k >= 5),FALSE,39,39,2850708936,169167364,2769715899
+Auckland,Marae on reservation land,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Marae on reservation land,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Other / Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Other / Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Other / Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Other / Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,People with disabilities,"$1-$9,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,People with disabilities,$1M-$4.99M,Published (k >= 5),FALSE,10,10,23091108,1948560,19647638
+Auckland,People with disabilities,"$250,000-$999,999",Published (k >= 5),FALSE,11,11,7025164,1958746,7031078
+Auckland,People with disabilities,"$50,000-$249,999",Published (k >= 5),FALSE,10,10,990013,124113,1048144
+Auckland,People with disabilities,$5M+,Published (k >= 5),FALSE,8,8,312523567,222200,301728439
+Auckland,Religious activities,$0 / Nil,Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Religious activities,"$1-$9,999",Published (k >= 5),FALSE,18,18,88566,75308,89352
+Auckland,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,59,59,1790826,1231810,1952945
+Auckland,Religious activities,$1M-$4.99M,Published (k >= 5),FALSE,22,22,51084751,32369461,42952124
+Auckland,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,67,67,34694596,22066244,31735180
+Auckland,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,111,111,15491413,10005979,14701435
+Auckland,Religious activities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Social services,"$1-$9,999",Published (k >= 5),FALSE,17,17,62959,18362,264266
+Auckland,Social services,"$10,000-$49,999",Published (k >= 5),FALSE,13,13,312570,186053,283320
+Auckland,Social services,$1M-$4.99M,Published (k >= 5),FALSE,25,25,59674658,4098603,58709032
+Auckland,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,25,25,13511880,1930000,11354397
+Auckland,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,28,28,3522355,1161295,3635432
+Auckland,Social services,$5M+,Published (k >= 5),FALSE,21,21,894181493,21584163,807946439
+Auckland,Sport / recreation,$0 / Nil,Published (k >= 5),FALSE,11,11,0,0,5531
+Auckland,Sport / recreation,"$1-$9,999",Published (k >= 5),FALSE,10,10,30209,8256,67458
+Auckland,Sport / recreation,"$10,000-$49,999",Published (k >= 5),FALSE,13,13,335551,11242,360675
+Auckland,Sport / recreation,$1M-$4.99M,Published (k >= 5),FALSE,14,14,30269220,528828,29433479
+Auckland,Sport / recreation,"$250,000-$999,999",Published (k >= 5),FALSE,11,11,5039001,653195,3704510
+Auckland,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,27,27,3124787,562849,2960017
+Auckland,Sport / recreation,$5M+,Published (k >= 5),FALSE,7,7,74176046,5812201,64749104
+Auckland,Unspecified,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Auckland,Unspecified,"$1-$9,999",Published (k >= 5),FALSE,8,8,24981,10684,86353
+Auckland,Unspecified,"$10,000-$49,999",Published (k >= 5),FALSE,26,26,577205,89139,860092
+Auckland,Unspecified,$1M-$4.99M,Published (k >= 5),FALSE,15,15,33217897,8288504,28551482
+Auckland,Unspecified,"$250,000-$999,999",Published (k >= 5),FALSE,8,8,5306727,969436,5687803
+Auckland,Unspecified,"$50,000-$249,999",Published (k >= 5),FALSE,22,22,3136582,656959,3031289
+Auckland,Unspecified,$5M+,Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Accommodation / housing,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Accommodation / housing,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,6,6,21793,100,64996
+Bay of Plenty,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,12,12,282249,97218,328951
+Bay of Plenty,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Arts / culture / heritage,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2821174,52424,2844232
+Bay of Plenty,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,596838,94155,675820
+Bay of Plenty,Arts / culture / heritage,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Community development,"$1-$9,999",Published (k >= 5),FALSE,11,11,32401,8621,76739
+Bay of Plenty,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,250920,87774,284651
+Bay of Plenty,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,12,12,1374562,459742,1321968
+Bay of Plenty,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,11,11,38560,13241,232283
+Bay of Plenty,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,11,11,217789,105730,248393
+Bay of Plenty,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,8,8,3629378,719927,2844537
+Bay of Plenty,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,9,9,1150824,308794,1444767
+Bay of Plenty,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Environment / conservation,"$1-$9,999",Published (k >= 5),FALSE,5,5,2689,441,13307
+Bay of Plenty,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Fund-raising,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Health,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Health,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Health,$1M-$4.99M,Published (k >= 5),FALSE,15,15,30368840,1037784,26717885
+Bay of Plenty,Health,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,3805838,277144,3818950
+Bay of Plenty,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Health,$5M+,Published (k >= 5),FALSE,11,11,160126140,5841790,152731059
+Bay of Plenty,Marae on reservation land,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Marae on reservation land,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Marae on reservation land,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Marae on reservation land,"$50,000-$249,999",Published (k >= 5),FALSE,8,8,893547,176978,687303
+Bay of Plenty,Other / Unspecified,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Other / Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Other / Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Other / Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,People with disabilities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,People with disabilities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,People with disabilities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Religious activities,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,13,13,364564,259346,339517
+Bay of Plenty,Religious activities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,12,12,5505697,3469625,5016926
+Bay of Plenty,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,11,11,1302305,970519,1202276
+Bay of Plenty,Social services,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Social services,"$1-$9,999",Published (k >= 5),FALSE,5,5,23960,6556,24057
+Bay of Plenty,Social services,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,165029,98492,373915
+Bay of Plenty,Social services,$1M-$4.99M,Published (k >= 5),FALSE,7,7,14738431,50629,14093434
+Bay of Plenty,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,11,11,5894327,1369926,5359350
+Bay of Plenty,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,11,11,1378329,231319,1369867
+Bay of Plenty,Social services,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Sport / recreation,"$10,000-$49,999",Published (k >= 5),FALSE,5,5,150663,10021,189183
+Bay of Plenty,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Sport / recreation,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2845575,163096,2392853
+Bay of Plenty,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,891658,59801,853797
+Bay of Plenty,Sport / recreation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Bay of Plenty,Unspecified,$1M-$4.99M,Published (k >= 5),FALSE,5,5,14881537,300530,14616929
+Bay of Plenty,Unspecified,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,1677656,202683,1532324
+Bay of Plenty,Unspecified,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,452265,22866,465241
+Canterbury,Accommodation / housing,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Accommodation / housing,$1M-$4.99M,Published (k >= 5),FALSE,5,5,11849155,2825,9097696
+Canterbury,Accommodation / housing,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,2039676,9434,1818115
+Canterbury,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Accommodation / housing,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,10,10,26908,10675,57968
+Canterbury,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,14,14,347297,131659,279324
+Canterbury,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Arts / culture / heritage,"$250,000-$999,999",Published (k >= 5),FALSE,9,9,3625577,1099562,3833752
+Canterbury,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,22,22,2461950,455823,2390363
+Canterbury,Arts / culture / heritage,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Care / protection of animals,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,918350,425678,830611
+Canterbury,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Community development,"$1-$9,999",Published (k >= 5),FALSE,9,9,24761,9748,60589
+Canterbury,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,17,17,487309,169599,399554
+Canterbury,Community development,$1M-$4.99M,Published (k >= 5),FALSE,6,6,10424043,962512,6646959
+Canterbury,Community development,"$250,000-$999,999",Published (k >= 5),FALSE,9,9,4360195,1265356,3303652
+Canterbury,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,25,25,2636548,905097,2769686
+Canterbury,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Education / training / research,$0 / Nil,Published (k >= 5),FALSE,8,8,0,0,18250
+Canterbury,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,12,12,44020,1640,80218
+Canterbury,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,21,21,541731,160536,543042
+Canterbury,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,15,15,8749778,449363,14167483
+Canterbury,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,24,24,2898080,264532,2728214
+Canterbury,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Emergency / disaster relief,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Emergency / disaster relief,"$1-$9,999",Published (k >= 5),FALSE,5,5,4873,3374,2378
+Canterbury,Emergency / disaster relief,"$10,000-$49,999",Published (k >= 5),FALSE,13,13,255765,57757,249053
+Canterbury,Emergency / disaster relief,"$50,000-$249,999",Published (k >= 5),FALSE,6,6,662865,167905,581845
+Canterbury,Emergency / disaster relief,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Environment / conservation,"$1-$9,999",Published (k >= 5),FALSE,9,9,20872,9488,68716
+Canterbury,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Environment / conservation,"$250,000-$999,999",Published (k >= 5),FALSE,7,7,3838565,794962,3152462
+Canterbury,Environment / conservation,"$50,000-$249,999",Published (k >= 5),FALSE,8,8,920625,261396,953258
+Canterbury,Environment / conservation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Fund-raising,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Fund-raising,"$1-$9,999",Published (k >= 5),FALSE,7,7,23074,18972,24737
+Canterbury,Fund-raising,"$10,000-$49,999",Published (k >= 5),FALSE,12,12,384135,223558,409909
+Canterbury,Fund-raising,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Fund-raising,"$50,000-$249,999",Published (k >= 5),FALSE,9,9,998673,704148,1092220
+Canterbury,Health,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Health,"$1-$9,999",Published (k >= 5),FALSE,11,11,46798,26619,38191
+Canterbury,Health,"$10,000-$49,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Health,$1M-$4.99M,Published (k >= 5),FALSE,15,15,48651113,6269992,49550667
+Canterbury,Health,"$250,000-$999,999",Published (k >= 5),FALSE,12,12,7224629,475587,5695288
+Canterbury,Health,"$50,000-$249,999",Published (k >= 5),FALSE,12,12,1706623,118523,1691208
+Canterbury,Health,$5M+,Published (k >= 5),FALSE,13,13,337060266,5431621,318599218
+Canterbury,Marae on reservation land,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Other / Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Other / Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Other / Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,People with disabilities,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,People with disabilities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,People with disabilities,$1M-$4.99M,Published (k >= 5),FALSE,6,6,16528513,410293,13753249
+Canterbury,People with disabilities,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2977783,179582,1571119
+Canterbury,People with disabilities,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,1014831,103115,862217
+Canterbury,People with disabilities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Religious activities,"$1-$9,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,28,28,894557,636208,869841
+Canterbury,Religious activities,$1M-$4.99M,Published (k >= 5),FALSE,13,13,25458789,13045898,22002939
+Canterbury,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,36,36,16818118,8891068,13324235
+Canterbury,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,46,46,6076497,3465463,7041711
+Canterbury,Religious activities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Social services,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Social services,"$10,000-$49,999",Published (k >= 5),FALSE,12,12,338391,91046,270096
+Canterbury,Social services,$1M-$4.99M,Published (k >= 5),FALSE,13,13,40967388,1640069,34576300
+Canterbury,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,21,21,10603179,1235565,9221710
+Canterbury,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,22,22,2920124,926207,3105228
+Canterbury,Social services,$5M+,Published (k >= 5),FALSE,6,6,118114486,5006578,112168985
+Canterbury,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Sport / recreation,"$1-$9,999",Published (k >= 5),FALSE,7,7,27031,6665,36961
+Canterbury,Sport / recreation,"$10,000-$49,999",Published (k >= 5),FALSE,13,13,322750,25488,262822
+Canterbury,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Sport / recreation,"$250,000-$999,999",Published (k >= 5),FALSE,8,8,4559050,203270,4536419
+Canterbury,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,22,22,2369555,572874,1961645
+Canterbury,Sport / recreation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Canterbury,Unspecified,"$1-$9,999",Published (k >= 5),FALSE,7,7,43917,5996,46654
+Canterbury,Unspecified,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,187283,60783,199309
+Canterbury,Unspecified,$1M-$4.99M,Published (k >= 5),FALSE,5,5,12711630,473554,11573455
+Canterbury,Unspecified,"$250,000-$999,999",Published (k >= 5),FALSE,9,9,4553009,516042,3387574
+Canterbury,Unspecified,"$50,000-$249,999",Published (k >= 5),FALSE,9,9,1047513,205411,993304
+Gisborne,Accommodation / housing,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Arts / culture / heritage,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Arts / culture / heritage,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Arts / culture / heritage,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Community development,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Community development,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,3549984,20033,3282394
+Gisborne,Education / training / research,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Emergency / disaster relief,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Fund-raising,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Marae on reservation land,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Marae on reservation land,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Marae on reservation land,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Marae on reservation land,"$50,000-$249,999",Published (k >= 5),FALSE,6,6,689754,180163,464730
+Gisborne,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,People with disabilities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Religious activities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Religious activities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Religious activities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Social services,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Social services,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Sport / recreation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Gisborne,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Accommodation / housing,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Accommodation / housing,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Arts / culture / heritage,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Arts / culture / heritage,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,817462,153532,742571
+Hawke's Bay,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Community development,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,224124,65689,316736
+Hawke's Bay,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,402096,228273,473821
+Hawke's Bay,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,6,6,30152,1165,33230
+Hawke's Bay,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,6,6,131815,50935,145709
+Hawke's Bay,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,12,12,1466922,304198,1439611
+Hawke's Bay,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Emergency / disaster relief,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Environment / conservation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Health,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Health,$1M-$4.99M,Published (k >= 5),FALSE,5,5,12485520,1021874,7359316
+Hawke's Bay,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Marae on reservation land,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Marae on reservation land,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Marae on reservation land,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Marae on reservation land,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,People with disabilities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,People with disabilities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,People with disabilities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,7,7,199826,116915,219590
+Hawke's Bay,Religious activities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,7,7,2782107,1641096,2547505
+Hawke's Bay,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,12,12,1813598,761897,1998941
+Hawke's Bay,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Social services,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Social services,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,507739,28438,594935
+Hawke's Bay,Sport / recreation,"$1-$9,999",Published (k >= 5),FALSE,5,5,28909,3575,27772
+Hawke's Bay,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,6,6,759597,79917,635138
+Hawke's Bay,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Hawke's Bay,Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Accommodation / housing,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Accommodation / housing,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,437448,161,469494
+Manawatū-Whanganui,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,12,12,44713,2589,74946
+Manawatū-Whanganui,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,184349,11918,197417
+Manawatū-Whanganui,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Arts / culture / heritage,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,8,8,972861,74491,1172719
+Manawatū-Whanganui,Care / protection of animals,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Care / protection of animals,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Community development,"$1-$9,999",Published (k >= 5),FALSE,11,11,44348,14976,77858
+Manawatū-Whanganui,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,15,15,427666,111842,416600
+Manawatū-Whanganui,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Community development,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2078382,398773,1529425
+Manawatū-Whanganui,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,11,11,1421215,88893,1312309
+Manawatū-Whanganui,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,16,16,61374,21533,127676
+Manawatū-Whanganui,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,16,16,493316,90600,475570
+Manawatū-Whanganui,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2703384,403166,2554229
+Manawatū-Whanganui,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,9,9,1217577,91750,1017722
+Manawatū-Whanganui,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Emergency / disaster relief,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Environment / conservation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Environment / conservation,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,2963445,33939,2883298
+Manawatū-Whanganui,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Fund-raising,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Health,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Health,"$10,000-$49,999",Published (k >= 5),FALSE,6,6,171711,68094,171270
+Manawatū-Whanganui,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Health,"$250,000-$999,999",Published (k >= 5),FALSE,8,8,3426390,214357,2948507
+Manawatū-Whanganui,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Health,$5M+,Published (k >= 5),FALSE,5,5,176831236,528105,174965184
+Manawatū-Whanganui,Marae on reservation land,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Marae on reservation land,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Marae on reservation land,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Marae on reservation land,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Marae on reservation land,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Other / Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Other / Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,People with disabilities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,People with disabilities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Religious activities,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,11,11,330315,249468,282548
+Manawatū-Whanganui,Religious activities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2969457,1731859,3143118
+Manawatū-Whanganui,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,20,20,2367510,1789066,2049360
+Manawatū-Whanganui,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Social services,$1M-$4.99M,Published (k >= 5),FALSE,7,7,12297968,906022,12460248
+Manawatū-Whanganui,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,14,14,7131720,179438,6847398
+Manawatū-Whanganui,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,6,6,925884,64346,1054685
+Manawatū-Whanganui,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,10,10,1032631,105321,1074274
+Manawatū-Whanganui,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Manawatū-Whanganui,Unspecified,"$250,000-$999,999",Published (k >= 5),FALSE,7,7,4424733,309590,4814664
+Manawatū-Whanganui,Unspecified,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,823561,9510,735957
+Manawatū-Whanganui,Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Accommodation / housing,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Arts / culture / heritage,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Arts / culture / heritage,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Arts / culture / heritage,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Arts / culture / heritage,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Community development,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,653615,164684,756696
+Marlborough,Education / training / research,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Education / training / research,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Education / training / research,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Emergency / disaster relief,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Environment / conservation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Religious activities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Religious activities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Social services,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Social services,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Sport / recreation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Marlborough,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Accommodation / housing,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Accommodation / housing,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Arts / culture / heritage,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Arts / culture / heritage,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Arts / culture / heritage,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Arts / culture / heritage,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Care / protection of animals,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Care / protection of animals,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Care / protection of animals,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Community development,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Education / training / research,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Education / training / research,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Education / training / research,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Education / training / research,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Emergency / disaster relief,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Religious activities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Religious activities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Religious activities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Social services,$1M-$4.99M,Published (k >= 5),FALSE,5,5,10352458,358048,9770589
+Nelson,Social services,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Social services,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Social services,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Sport / recreation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Nelson,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Accommodation / housing,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Accommodation / housing,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Accommodation / housing,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Accommodation / housing,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,6,6,19260,9163,30177
+Northland,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,10,10,271282,52583,221771
+Northland,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Arts / culture / heritage,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,503405,77518,515324
+Northland,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Care / protection of animals,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Community development,"$1-$9,999",Published (k >= 5),FALSE,10,10,31476,14265,38805
+Northland,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,177380,54949,204298
+Northland,Community development,$1M-$4.99M,Published (k >= 5),FALSE,6,6,10809411,511477,10586003
+Northland,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Community development,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Education / training / research,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,209966,70543,241910
+Northland,Education / training / research,$1M-$4.99M,Published (k >= 5),FALSE,5,5,6493600,1354060,5702307
+Northland,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2463342,641775,1583358
+Northland,Education / training / research,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Emergency / disaster relief,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Emergency / disaster relief,"$10,000-$49,999",Published (k >= 5),FALSE,6,6,167180,57479,133829
+Northland,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Emergency / disaster relief,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,527078,136621,285755
+Northland,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Environment / conservation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Environment / conservation,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,708960,271582,703235
+Northland,Fund-raising,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Health,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Health,$5M+,Published (k >= 5),FALSE,7,7,182101506,2138527,171722361
+Northland,Marae on reservation land,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Marae on reservation land,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Marae on reservation land,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Marae on reservation land,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,730527,139490,720031
+Northland,Other / Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Other / Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Other / Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,People with disabilities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,People with disabilities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,7,7,158919,126528,137313
+Northland,Religious activities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,17,17,2053123,1189277,2068474
+Northland,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Social services,$1M-$4.99M,Published (k >= 5),FALSE,6,6,8756534,126987,8453818
+Northland,Social services,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,520943,60104,610026
+Northland,Social services,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,10,10,1150674,234689,1011931
+Northland,Sport / recreation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Northland,Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Accommodation / housing,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Accommodation / housing,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Accommodation / housing,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,15,15,78470,6252,156908
+Otago,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,25,25,709950,164244,658561
+Otago,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Arts / culture / heritage,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,17,17,2116399,571441,1691127
+Otago,Arts / culture / heritage,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Care / protection of animals,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Community development,"$1-$9,999",Published (k >= 5),FALSE,9,9,39554,5699,45616
+Otago,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,11,11,226740,72786,226395
+Otago,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Community development,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,2678146,214773,3212578
+Otago,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,16,16,1664521,610617,1509723
+Otago,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,12,12,45198,13705,54092
+Otago,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,12,12,291894,90055,254251
+Otago,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Education / training / research,"$250,000-$999,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,11,11,1127406,419720,882310
+Otago,Emergency / disaster relief,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,206955,58618,139831
+Otago,Emergency / disaster relief,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Emergency / disaster relief,"$50,000-$249,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Environment / conservation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Environment / conservation,"$50,000-$249,999",Published (k >= 5),FALSE,10,10,1186730,320760,930454
+Otago,Environment / conservation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Fund-raising,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Fund-raising,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Fund-raising,"$10,000-$49,999",Published (k >= 5),FALSE,13,13,331531,164678,326208
+Otago,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Fund-raising,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,394772,259390,241636
+Otago,Fund-raising,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Health,"$1-$9,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Health,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Health,$1M-$4.99M,Published (k >= 5),FALSE,9,9,28842169,4477112,24638861
+Otago,Health,"$250,000-$999,999",Published (k >= 5),FALSE,7,7,4741027,317252,4530663
+Otago,Health,"$50,000-$249,999",Published (k >= 5),FALSE,8,8,907714,53199,1199165
+Otago,Health,$5M+,Published (k >= 5),FALSE,10,10,280919334,6265883,279518698
+Otago,Marae on reservation land,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Marae on reservation land,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,People with disabilities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,People with disabilities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,People with disabilities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,People with disabilities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Religious activities,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,12,12,334499,236974,341912
+Otago,Religious activities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,7,7,3482326,1997435,3400383
+Otago,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,14,14,1654949,959372,1632573
+Otago,Religious activities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Social services,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Social services,$1M-$4.99M,Published (k >= 5),FALSE,9,9,18958354,677254,19198404
+Otago,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,7,7,3563419,136396,3207932
+Otago,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,6,6,489157,242922,527038
+Otago,Social services,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Sport / recreation,"$1-$9,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Sport / recreation,"$10,000-$49,999",Published (k >= 5),FALSE,7,7,165849,39099,114665
+Otago,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Sport / recreation,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,2295697,99752,2029537
+Otago,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,19,19,2057179,376274,2219712
+Otago,Unspecified,"$1-$9,999",Published (k >= 5),FALSE,5,5,20207,8090,58710
+Otago,Unspecified,"$10,000-$49,999",Published (k >= 5),FALSE,5,5,122342,26358,104186
+Otago,Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Otago,Unspecified,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,548110,263415,480916
+Otago,Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Arts / culture / heritage,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,6,6,152458,34637,158087
+Southland,Arts / culture / heritage,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,10,10,1085028,214358,1060563
+Southland,Care / protection of animals,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Community development,"$1-$9,999",Published (k >= 5),FALSE,6,6,27474,4826,26457
+Southland,Community development,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,877660,211224,2011395
+Southland,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,14,14,54768,17259,61336
+Southland,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,239843,130145,204693
+Southland,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Education / training / research,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Education / training / research,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Emergency / disaster relief,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,201670,51178,162272
+Southland,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Emergency / disaster relief,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Environment / conservation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Fund-raising,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Fund-raising,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,597123,515900,473734
+Southland,Health,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Other / Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,People with disabilities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,People with disabilities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,7,7,205677,145445,227534
+Southland,Religious activities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,2763321,1538129,1902113
+Southland,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,14,14,1689073,1207397,1756879
+Southland,Social services,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Social services,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Social services,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Social services,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Social services,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Sport / recreation,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,261314,73697,288789
+Southland,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Sport / recreation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Unspecified,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Southland,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Arts / culture / heritage,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,203944,62996,302294
+Taranaki,Arts / culture / heritage,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,700864,143664,976956
+Taranaki,Care / protection of animals,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Community development,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,206091,74959,166071
+Taranaki,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Community development,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Community development,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Education / training / research,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Education / training / research,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Education / training / research,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Education / training / research,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Emergency / disaster relief,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Environment / conservation,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,2908422,341423,2703005
+Taranaki,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Fund-raising,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Health,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Health,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Marae on reservation land,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Marae on reservation land,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Other / Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,People with disabilities,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Religious activities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Religious activities,"$250,000-$999,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,12,12,1461278,873064,1376254
+Taranaki,Social services,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Social services,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,3064002,157400,3006714
+Taranaki,Social services,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,843312,112510,794407
+Taranaki,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Taranaki,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Arts / culture / heritage,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Arts / culture / heritage,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Community development,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Education / training / research,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Education / training / research,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Education / training / research,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Education / training / research,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Emergency / disaster relief,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Environment / conservation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Fund-raising,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Health,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Health,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Religious activities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Religious activities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Social services,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Social services,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Sport / recreation,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Tasman,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Unspecified / Overseas,Education / training / research,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Accommodation / housing,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Accommodation / housing,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Accommodation / housing,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,8,8,36137,4222,40430
+Waikato,Arts / culture / heritage,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Arts / culture / heritage,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Arts / culture / heritage,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,9,9,1017267,502131,922253
+Waikato,Care / protection of animals,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Care / protection of animals,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Care / protection of animals,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Care / protection of animals,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Community development,"$1-$9,999",Published (k >= 5),FALSE,10,10,40337,30137,37440
+Waikato,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,17,17,450493,95194,473646
+Waikato,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Community development,"$250,000-$999,999",Published (k >= 5),FALSE,11,11,6839998,1757645,6185305
+Waikato,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,19,19,2506280,641266,2188042
+Waikato,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,9,9,37486,11484,38199
+Waikato,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,7,7,152702,82436,139561
+Waikato,Education / training / research,$1M-$4.99M,Published (k >= 5),FALSE,8,8,11789382,1203338,8473016
+Waikato,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,14,14,6474039,459132,6495953
+Waikato,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,11,11,1296304,209172,1216641
+Waikato,Education / training / research,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Emergency / disaster relief,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,192492,82947,213802
+Waikato,Emergency / disaster relief,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Emergency / disaster relief,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,2721494,285004,872300
+Waikato,Emergency / disaster relief,"$50,000-$249,999",Published (k >= 5),FALSE,9,9,1044416,341101,693773
+Waikato,Emergency / disaster relief,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Environment / conservation,"$1-$9,999",Published (k >= 5),FALSE,6,6,9189,3707,10321
+Waikato,Environment / conservation,"$10,000-$49,999",Published (k >= 5),FALSE,5,5,134855,50158,71497
+Waikato,Environment / conservation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Environment / conservation,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,737170,103244,504539
+Waikato,Environment / conservation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Fund-raising,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Fund-raising,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Fund-raising,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,206349,129192,538438
+Waikato,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Fund-raising,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Health,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Health,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Health,"$10,000-$49,999",Published (k >= 5),FALSE,7,7,174396,143564,131666
+Waikato,Health,$1M-$4.99M,Published (k >= 5),FALSE,7,7,15772578,2694500,12091312
+Waikato,Health,"$250,000-$999,999",Published (k >= 5),FALSE,9,9,4673253,42700,4590469
+Waikato,Health,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,739940,98466,601478
+Waikato,Health,$5M+,Published (k >= 5),FALSE,10,10,367874500,3407756,360966786
+Waikato,Marae on reservation land,"$10,000-$49,999",Published (k >= 5),FALSE,5,5,189696,75796,496614
+Waikato,Marae on reservation land,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Marae on reservation land,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Marae on reservation land,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Other / Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Other / Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,People with disabilities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,People with disabilities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,People with disabilities,"$250,000-$999,999",Published (k >= 5),FALSE,6,6,3249604,199492,3240751
+Waikato,People with disabilities,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,People with disabilities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Religious activities,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Religious activities,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,16,16,381206,229936,731357
+Waikato,Religious activities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,17,17,8467040,4612464,8413497
+Waikato,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,31,31,3751823,1841630,3690201
+Waikato,Religious activities,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Social services,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Social services,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Social services,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,249229,106724,226575
+Waikato,Social services,$1M-$4.99M,Published (k >= 5),FALSE,9,9,20056120,4239101,20506878
+Waikato,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,13,13,6728558,1148289,6371324
+Waikato,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,18,18,2290183,363616,2240641
+Waikato,Social services,$5M+,Published (k >= 5),FALSE,5,5,36172207,6899484,35050361
+Waikato,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Sport / recreation,"$1-$9,999",Published (k >= 5),FALSE,5,5,21823,0,14808
+Waikato,Sport / recreation,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,176276,45751,287909
+Waikato,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Sport / recreation,"$250,000-$999,999",Published (k >= 5),FALSE,9,9,3866376,752651,3811765
+Waikato,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,8,8,652606,108992,868954
+Waikato,Sport / recreation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Unspecified,"$10,000-$49,999",Published (k >= 5),FALSE,7,7,226914,96850,214774
+Waikato,Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Unspecified,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Waikato,Unspecified,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,610679,188035,527246
+Waikato,Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Accommodation / housing,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Accommodation / housing,"$10,000-$49,999",Published (k >= 5),FALSE,6,6,205910,8259,187645
+Wellington,Accommodation / housing,$1M-$4.99M,Published (k >= 5),FALSE,5,5,10266399,258047,10637904
+Wellington,Accommodation / housing,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Accommodation / housing,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Accommodation / housing,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Arts / culture / heritage,$0 / Nil,Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Arts / culture / heritage,"$1-$9,999",Published (k >= 5),FALSE,17,17,61724,16832,143288
+Wellington,Arts / culture / heritage,"$10,000-$49,999",Published (k >= 5),FALSE,14,14,409874,188516,336411
+Wellington,Arts / culture / heritage,$1M-$4.99M,Published (k >= 5),FALSE,9,9,14165296,1729726,13131857
+Wellington,Arts / culture / heritage,"$250,000-$999,999",Published (k >= 5),FALSE,13,13,6406268,624023,6737004
+Wellington,Arts / culture / heritage,"$50,000-$249,999",Published (k >= 5),FALSE,24,24,2773098,651078,2583069
+Wellington,Arts / culture / heritage,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Care / protection of animals,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Care / protection of animals,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Care / protection of animals,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Care / protection of animals,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Care / protection of animals,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Community development,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Community development,"$1-$9,999",Published (k >= 5),FALSE,11,11,49335,14720,266986
+Wellington,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,18,18,457868,233912,405274
+Wellington,Community development,$1M-$4.99M,Published (k >= 5),FALSE,9,9,20099538,630069,15464793
+Wellington,Community development,"$250,000-$999,999",Published (k >= 5),FALSE,12,12,6824804,665295,5223222
+Wellington,Community development,"$50,000-$249,999",Published (k >= 5),FALSE,17,17,2098797,476120,1779978
+Wellington,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Education / training / research,$0 / Nil,Published (k >= 5),FALSE,6,6,0,0,1401
+Wellington,Education / training / research,"$1-$9,999",Published (k >= 5),FALSE,39,39,128234,29286,156583
+Wellington,Education / training / research,"$10,000-$49,999",Published (k >= 5),FALSE,33,33,863368,285196,826165
+Wellington,Education / training / research,$1M-$4.99M,Published (k >= 5),FALSE,22,22,47062476,1458722,42075371
+Wellington,Education / training / research,"$250,000-$999,999",Published (k >= 5),FALSE,26,26,12477026,853709,9589285
+Wellington,Education / training / research,"$50,000-$249,999",Published (k >= 5),FALSE,29,29,3626932,953918,3501022
+Wellington,Education / training / research,$5M+,Published (k >= 5),FALSE,9,9,185483359,1546001,170242951
+Wellington,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Emergency / disaster relief,"$10,000-$49,999",Published (k >= 5),FALSE,8,8,203388,8797,254081
+Wellington,Emergency / disaster relief,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Emergency / disaster relief,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Emergency / disaster relief,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,670617,214424,744844
+Wellington,Emergency / disaster relief,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Environment / conservation,"$1-$9,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Environment / conservation,"$10,000-$49,999",Published (k >= 5),FALSE,12,12,291647,71274,246364
+Wellington,Environment / conservation,$1M-$4.99M,Published (k >= 5),FALSE,6,6,16131983,2187259,17111051
+Wellington,Environment / conservation,"$250,000-$999,999",Published (k >= 5),FALSE,7,7,4657164,911886,6483575
+Wellington,Environment / conservation,"$50,000-$249,999",Published (k >= 5),FALSE,8,8,999965,243028,1100717
+Wellington,Environment / conservation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Fund-raising,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Fund-raising,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Fund-raising,"$10,000-$49,999",Published (k >= 5),FALSE,6,6,159355,71461,193382
+Wellington,Fund-raising,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Fund-raising,"$50,000-$249,999",Published (k >= 5),FALSE,7,7,955150,512885,654323
+Wellington,Fund-raising,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Health,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Health,"$1-$9,999",Published (k >= 5),FALSE,14,14,67382,8941,138929
+Wellington,Health,"$10,000-$49,999",Published (k >= 5),FALSE,23,23,546153,143009,735142
+Wellington,Health,$1M-$4.99M,Published (k >= 5),FALSE,16,16,40707525,4779015,37184158
+Wellington,Health,"$250,000-$999,999",Published (k >= 5),FALSE,14,14,7517075,940926,7495915
+Wellington,Health,"$50,000-$249,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Health,$5M+,Published (k >= 5),FALSE,10,10,363223943,36190894,345922165
+Wellington,Marae on reservation land,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Marae on reservation land,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Marae on reservation land,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Other / Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Other / Unspecified,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Other / Unspecified,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Other / Unspecified,"$250,000-$999,999",Published (k >= 5),FALSE,5,5,2880041,433967,2820563
+Wellington,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Other / Unspecified,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,People with disabilities,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,People with disabilities,"$1-$9,999",Published (k >= 5),FALSE,13,13,56188,1633,487721
+Wellington,People with disabilities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,People with disabilities,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,People with disabilities,"$250,000-$999,999",Published (k >= 5),FALSE,11,11,6038433,84834,5486157
+Wellington,People with disabilities,"$50,000-$249,999",Published (k >= 5),FALSE,5,5,815512,203162,490977
+Wellington,People with disabilities,$5M+,Published (k >= 5),FALSE,6,6,528501573,17160409,513207671
+Wellington,Religious activities,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Religious activities,"$1-$9,999",Published (k >= 5),FALSE,14,14,57336,20060,79339
+Wellington,Religious activities,"$10,000-$49,999",Published (k >= 5),FALSE,11,11,277316,136859,258617
+Wellington,Religious activities,$1M-$4.99M,Published (k >= 5),FALSE,9,9,18205338,3111218,13806978
+Wellington,Religious activities,"$250,000-$999,999",Published (k >= 5),FALSE,25,25,13676915,7968501,11504555
+Wellington,Religious activities,"$50,000-$249,999",Published (k >= 5),FALSE,39,39,5556898,3854148,4756529
+Wellington,Religious activities,$5M+,Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Social services,$0 / Nil,Published (k >= 5),FALSE,5,5,0,0,0
+Wellington,Social services,"$1-$9,999",Published (k >= 5),FALSE,14,14,69447,34945,160769
+Wellington,Social services,"$10,000-$49,999",Published (k >= 5),FALSE,17,17,479039,103597,433577
+Wellington,Social services,$1M-$4.99M,Published (k >= 5),FALSE,20,20,45995022,6014804,44777948
+Wellington,Social services,"$250,000-$999,999",Published (k >= 5),FALSE,23,23,12226664,1757438,12148912
+Wellington,Social services,"$50,000-$249,999",Published (k >= 5),FALSE,14,14,1878809,809854,2013616
+Wellington,Social services,$5M+,Published (k >= 5),FALSE,13,13,328897366,22381276,309398018
+Wellington,Sport / recreation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Sport / recreation,"$1-$9,999",Published (k >= 5),FALSE,9,9,27929,2500,37050
+Wellington,Sport / recreation,"$10,000-$49,999",Published (k >= 5),FALSE,9,9,319367,56540,346555
+Wellington,Sport / recreation,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Sport / recreation,"$50,000-$249,999",Published (k >= 5),FALSE,12,12,1619752,215861,1580887
+Wellington,Sport / recreation,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Unspecified,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Unspecified,"$1-$9,999",Published (k >= 5),FALSE,9,9,40277,9632,66555
+Wellington,Unspecified,"$10,000-$49,999",Published (k >= 5),FALSE,11,11,212164,40353,314817
+Wellington,Unspecified,$1M-$4.99M,Published (k >= 5),FALSE,11,11,35753923,656722,33177892
+Wellington,Unspecified,"$250,000-$999,999",Published (k >= 5),FALSE,14,14,7878222,878219,6803035
+Wellington,Unspecified,"$50,000-$249,999",Secondary (complementary),TRUE,NA,Suppressed,NA,NA,NA
+Wellington,Unspecified,$5M+,Published (k >= 5),FALSE,9,9,277279001,1129817,245044229
+West Coast,Arts / culture / heritage,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Arts / culture / heritage,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Arts / culture / heritage,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Arts / culture / heritage,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Arts / culture / heritage,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Care / protection of animals,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Community development,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Community development,"$10,000-$49,999",Published (k >= 5),FALSE,5,5,151591,34139,100777
+West Coast,Community development,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Community development,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Community development,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Education / training / research,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Education / training / research,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Emergency / disaster relief,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Emergency / disaster relief,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Emergency / disaster relief,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Environment / conservation,$0 / Nil,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Environment / conservation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Environment / conservation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Environment / conservation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Fund-raising,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Health,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Health,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Health,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Marae on reservation land,$5M+,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Other / Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Religious activities,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Social services,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Social services,$1M-$4.99M,Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Social services,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Sport / recreation,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Sport / recreation,"$10,000-$49,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Sport / recreation,"$250,000-$999,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Unspecified,"$1-$9,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA
+West Coast,Unspecified,"$50,000-$249,999",Primary (n < 5),TRUE,NA,Suppressed,NA,NA,NA

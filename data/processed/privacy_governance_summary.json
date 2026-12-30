@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-12-30T01:59:45Z",
+  "pseudonymisation_algorithm": "Salted SHA-256 (env HASH_SALT, truncated 24-hex with NZCH_ prefix)",
+  "k_anonymity_threshold": 5,
+  "pii_columns_dropped_count": 27,
+  "pii_columns_dropped": ["id", "annual_return_id", "charity_registration_number", "nzbn_number", "name", "other_names", "postal_address_line1", "postal_address_line2", "postal_address_suburb", "postal_address_city", "postal_address_postcode", "street_address_line1", "street_address_line2", "street_address_suburb", "street_address_city", "street_address_postcode", "telephone", "fax", "charity_email_address", "website", "certifying_officer_name", "approvedby_first_name", "approvedby_last_name", "approvedby_position", "postcode_clean", "raw_city_combined", "name_norm"],
+  "total_charities": 6000,
+  "total_cells": 1108,
+  "primary_suppressed_cells": 738,
+  "secondary_suppressed_cells": 16,
+  "total_suppressed_cells": 754,
+  "published_cells": 354,
+  "pct_cells_suppressed": 68.1,
+  "published_charities": 4431,
+  "suppressed_charities": 1569,
+  "pct_charities_suppressed": 26.1,
+  "grand_total_income_nzd": 14946901328,
+  "published_income_nzd": 9643056646,
+  "suppressed_income_nzd": 5303844682,
+  "pct_income_retained_published": 64.5,
+  "conservation_check_passed": true
+}

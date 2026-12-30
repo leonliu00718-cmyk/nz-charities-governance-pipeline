@@ -1,0 +1,46 @@
+# Secrets & local environment variables (NEVER commit .env)
+.env
+.env.*
+!.env.example
+.Renviron
+
+# Raw & interim data (strictly local / read-only raw)
+data/raw/
+data/interim/
+
+# Any unredacted PII or sensitive exports
+*pii*
+*PII*
+*unredacted*
+*raw_export*
+*.sqlite
+*.db
+
+# R / RStudio / Quarto temporary artifacts
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+*_cache/
+*_files/
+.quarto/
+
+# renv local library cache (keep renv.lock, renv/activate.R, .Rprofile)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Python virtual environment (if created)
+.venv/
+__pycache__/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

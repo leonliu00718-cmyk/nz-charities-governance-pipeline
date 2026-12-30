@@ -1,0 +1,18 @@
+nz_region,total_cells,primary_suppressed_cells,secondary_suppressed_cells,published_cells,region_counts_suppressed,total_records,suppressed_records,published_records,pct_cells_suppressed,pct_records_suppressed
+Auckland,96,27,4,65,FALSE,1480,83,1397,32.3,5.6
+Wellington,101,39,5,57,FALSE,902,117,785,43.6,13
+Canterbury,90,36,2,52,FALSE,761,100,661,42.2,13.1
+Waikato,92,53,0,39,FALSE,502,118,384,57.6,23.5
+Otago,80,46,4,30,FALSE,412,108,304,62.5,26.2
+Bay of Plenty,83,53,0,30,FALSE,372,115,257,63.9,30.9
+Manawatū-Whanganui,80,55,0,25,FALSE,357,122,235,68.8,34.2
+Northland,84,65,0,19,FALSE,277,140,137,77.4,50.5
+Hawke's Bay,65,52,0,13,FALSE,205,113,92,80,55.1
+Southland,64,52,0,12,FALSE,200,100,100,81.2,50
+Taranaki,62,54,1,7,FALSE,161,109,52,88.7,67.7
+Nelson,50,49,0,1,FALSE,86,81,5,98,94.2
+Gisborne,42,40,0,2,FALSE,85,73,12,95.2,85.9
+Marlborough,45,44,0,1,FALSE,72,67,5,97.8,93.1
+Tasman,38,38,0,0,FALSE,70,70,0,100,100
+West Coast,35,34,0,1,TRUE,NA,NA,NA,97.1,NA
+Unspecified / Overseas,1,1,0,0,TRUE,NA,NA,NA,100,NA

@@ -1,0 +1,18 @@
+nz_region,total_charities_published,is_suppressed,flagged_charities_published,anomaly_rate_pct
+Auckland,1480,FALSE,87,5.88
+Wellington,902,FALSE,52,5.76
+Canterbury,761,FALSE,46,6.04
+Waikato,502,FALSE,20,3.98
+Otago,412,FALSE,23,5.58
+Bay of Plenty,372,FALSE,23,6.18
+Manawatū-Whanganui,357,FALSE,18,5.04
+Northland,277,FALSE,17,6.14
+Hawke's Bay,205,FALSE,12,5.85
+Southland,200,FALSE,11,5.5
+Taranaki,161,TRUE,NA,NA
+Nelson,86,TRUE,NA,NA
+Gisborne,85,FALSE,5,5.88
+Marlborough,72,FALSE,5,6.94
+Tasman,70,TRUE,NA,NA
+West Coast,NA,TRUE,NA,NA
+Unspecified / Overseas,NA,TRUE,NA,NA

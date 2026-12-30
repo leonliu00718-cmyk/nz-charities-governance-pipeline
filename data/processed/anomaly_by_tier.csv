@@ -1,0 +1,5 @@
+reporting_tier,total_charities_published,is_suppressed,flagged_charities_published,anomaly_rate_pct
+Tier3,2873,FALSE,100,3.48
+Tier4,2467,FALSE,186,7.54
+Tier2,483,TRUE,NA,NA
+Tier1,177,TRUE,NA,NA

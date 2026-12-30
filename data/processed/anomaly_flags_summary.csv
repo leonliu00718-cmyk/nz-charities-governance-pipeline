@@ -1,0 +1,6 @@
+rule_code,rule_label,flagged_n,evaluated_n,flagged_pct_of_evaluated,flagged_pct_of_total
+flag_mad_revenue_outlier,Robust MAD Tier Revenue Outlier (|z| > 3.0),192,5755,3.34,3.2
+flag_tier_threshold_breach,"XRB Statutory Tier Cap Breach (T4>$140k, T3>$5M, T2>$33M)",80,6000,1.33,1.33
+flag_extreme_exp_ratio,Extreme Expenditure-to-Income Ratio (>= P99),43,4280,1,0.72
+flag_high_rev_zero_ops,High Revenue (>= $250k) with Zero Staff & Assets,26,6000,0.43,0.43
+flag_extreme_yoy_jump,Extreme YoY Revenue Swing (>= 5x or <= 0.2x),15,410,3.66,0.25

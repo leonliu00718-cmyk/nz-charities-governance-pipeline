@@ -1,0 +1,107 @@
+{
+  "generated_at_utc": "2026-12-30T01:59:44Z",
+  "raw_returns_rows": 6000,
+  "raw_orgs_rows": 6000,
+  "invalid_cc_rows_dropped": 0,
+  "returns_exact_duplicates_removed": 0,
+  "orgs_exact_duplicates_removed": 977,
+  "clean_unique_charities": 6000,
+  "orgs_enriched_match_n": 626,
+  "orgs_enriched_match_pct": 10.4,
+  "dirty_text_cells_cleaned": 2620,
+  "raw_distinct_city_strings": 449,
+  "clean_distinct_regions": 17,
+  "city_strings_harmonised_n": 4106,
+  "auckland_records_n": 1480,
+  "auckland_share_pct": 24.7,
+  "postcodes_repaired_leading_zero": 202,
+  "postcodes_invalid_nulled": 0,
+  "postcodes_valid_pct": 99.8,
+  "fuzzy_near_duplicate_pairs_jw94": 87,
+  "return_year_min": 2025,
+  "return_year_max": 2026,
+  "missingness_summary": [
+    {
+      "variable": "govt_grants_contracts",
+      "missing_n": 6000,
+      "missing_pct": 100,
+      "diagnostic_classification": "Structurally Absent (100% legacy/unused in 2025-26 schema)"
+    },
+    {
+      "variable": "total_operating_expenditure_num",
+      "missing_n": 6000,
+      "missing_pct": 100,
+      "diagnostic_classification": "Structurally Absent (100% legacy/unused in 2025-26 schema)"
+    },
+    {
+      "variable": "org_legal_structure",
+      "missing_n": 5374,
+      "missing_pct": 89.57,
+      "p_value_vs_tier": 6.36e-16,
+      "p_value_vs_income": 8.72e-31,
+      "diagnostic_classification": "MAR (regime/tier-dependent, p < 0.001)"
+    },
+    {
+      "variable": "total_gross_income_last_year",
+      "missing_n": 3489,
+      "missing_pct": 58.15,
+      "p_value_vs_tier": 0,
+      "p_value_vs_income": 0,
+      "diagnostic_classification": "MAR (regime/tier-dependent, p < 0.001)"
+    },
+    {
+      "variable": "total_assets",
+      "missing_n": 2462,
+      "missing_pct": 41.03,
+      "p_value_vs_tier": 0,
+      "p_value_vs_income": 0,
+      "diagnostic_classification": "MAR (regime/tier-dependent, p < 0.001)"
+    },
+    {
+      "variable": "main_sector_name",
+      "missing_n": 343,
+      "missing_pct": 5.72,
+      "p_value_vs_tier": 0.0538,
+      "p_value_vs_income": 0.133,
+      "diagnostic_classification": "Consistent with MCAR (p >= 0.05)"
+    },
+    {
+      "variable": "postcode_clean",
+      "missing_n": 12,
+      "missing_pct": 0.2,
+      "p_value_vs_tier": 0.136,
+      "p_value_vs_income": 0.0365,
+      "diagnostic_classification": "Likely MAR (p < 0.05)"
+    },
+    {
+      "variable": "total_gross_income",
+      "missing_n": 0,
+      "missing_pct": 0,
+      "diagnostic_classification": "Complete (0% missing)"
+    },
+    {
+      "variable": "total_expenditure",
+      "missing_n": 0,
+      "missing_pct": 0,
+      "diagnostic_classification": "Complete (0% missing)"
+    },
+    {
+      "variable": "donations_koha",
+      "missing_n": 0,
+      "missing_pct": 0,
+      "diagnostic_classification": "Complete (0% missing)"
+    },
+    {
+      "variable": "total_paid_staff",
+      "missing_n": 0,
+      "missing_pct": 0,
+      "diagnostic_classification": "Complete (0% missing)"
+    },
+    {
+      "variable": "avg_volunteers_per_week",
+      "missing_n": 0,
+      "missing_pct": 0,
+      "diagnostic_classification": "Complete (0% missing)"
+    }
+  ]
+}

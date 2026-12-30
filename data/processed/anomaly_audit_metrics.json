@@ -1,0 +1,53 @@
+{
+  "generated_at_utc": "2026-12-30T01:59:46Z",
+  "total_evaluated": 6000,
+  "total_flagged_any": 329,
+  "total_flagged_pct": 5.48,
+  "single_flag_n": 304,
+  "multi_flag_n": 25,
+  "yoy_evaluable_n": 410,
+  "yoy_p99_threshold": 5.28,
+  "exp_inc_p99_threshold": 2.83,
+  "rules": [
+    {
+      "rule_code": "flag_mad_revenue_outlier",
+      "rule_label": "Robust MAD Tier Revenue Outlier (|z| > 3.0)",
+      "flagged_n": 192,
+      "evaluated_n": 5755,
+      "flagged_pct_of_evaluated": 3.34,
+      "flagged_pct_of_total": 3.2
+    },
+    {
+      "rule_code": "flag_tier_threshold_breach",
+      "rule_label": "XRB Statutory Tier Cap Breach (T4>$140k, T3>$5M, T2>$33M)",
+      "flagged_n": 80,
+      "evaluated_n": 6000,
+      "flagged_pct_of_evaluated": 1.33,
+      "flagged_pct_of_total": 1.33
+    },
+    {
+      "rule_code": "flag_extreme_exp_ratio",
+      "rule_label": "Extreme Expenditure-to-Income Ratio (>= P99)",
+      "flagged_n": 43,
+      "evaluated_n": 4280,
+      "flagged_pct_of_evaluated": 1,
+      "flagged_pct_of_total": 0.72
+    },
+    {
+      "rule_code": "flag_high_rev_zero_ops",
+      "rule_label": "High Revenue (>= $250k) with Zero Staff & Assets",
+      "flagged_n": 26,
+      "evaluated_n": 6000,
+      "flagged_pct_of_evaluated": 0.43,
+      "flagged_pct_of_total": 0.43
+    },
+    {
+      "rule_code": "flag_extreme_yoy_jump",
+      "rule_label": "Extreme YoY Revenue Swing (>= 5x or <= 0.2x)",
+      "flagged_n": 15,
+      "evaluated_n": 410,
+      "flagged_pct_of_evaluated": 3.66,
+      "flagged_pct_of_total": 0.25
+    }
+  ]
+}

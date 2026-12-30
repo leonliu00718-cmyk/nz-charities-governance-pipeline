@@ -1,0 +1,70 @@
+name: Render Charity Data Governance Report
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'R/**'
+      - 'reports/**'
+      - 'tests/**'
+      - 'renv.lock'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-audit-and-render:
+    runs-on: ubuntu-latest
+    env:
+      HASH_SALT: ${{ secrets.HASH_SALT }}
+      MAX_RECORDS: "6000"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify HASH_SALT secret is configured
+        run: |
+          if [ -z "$HASH_SALT" ]; then
+            echo "::error::HASH_SALT repository secret is not set. Add it under Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+          use-public-rspm: true
+
+      - name: Set up renv
+        uses: r-lib/actions/setup-renv@v2
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Run data governance pipeline
+        run: |
+          Rscript R/01_fetch_data.R
+          Rscript R/02_clean_standardise.R
+          Rscript R/03_deidentify_privacy.R
+          Rscript R/04_anomaly_audit.R
+          Rscript R/05_export_showcase_assets.R
+
+      - name: Render self-contained Quarto report to docs/index.html
+        run: |
+          (cd reports && quarto render charity_data_audit.qmd --output index.html)
+          mv reports/index.html docs/index.html
+
+      - name: Run automated data validation and PII leak tests
+        run: |
+          Rscript tests/test_pipeline.R
+
+      - name: Commit refreshed public outputs (never raw or interim data)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html assets/showcase/ data/processed/
+          git diff --cached --quiet || git commit -m "chore: refresh anonymised audit report and showcase charts"
+          git push
